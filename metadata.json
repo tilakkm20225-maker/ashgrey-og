@@ -1,0 +1,6 @@
+{
+  "name": "AshGray Physics Sandbox",
+  "description": "A cozy top-down real-life physics sandbox simulator inspired by classic town-and-route RPG adventures, featuring realistic object interactions, weather, fire, water, electricity, tethers, and wild creature catching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
