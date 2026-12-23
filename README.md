@@ -4,7 +4,7 @@ A top-down 2D real-life physics sandbox and town-and-route RPG adventure featuri
 
 ## Live Demo
 
-- **Play the Game:** [https://ais-pre-dpdmmalruuvhlqkyozglxz-1040626351055.asia-northeast1.run.app](https://ais-pre-dpdmmalruuvhlqkyozglxz-1040626351055.asia-northeast1.run.app)
+- **Play the Game:** [https://ashgray-physics-sandbox.ai.studio](https://ashgray-physics-sandbox.ai.studio)
 - **GitHub Repository:** [https://github.com/tilakkm20225-maker/ashgrey-og](https://github.com/tilakkm20225-maker/ashgrey-og)
 
 ---
