@@ -459,4 +459,6 @@ export interface HudSnapshot {
   nearNpc: { id: string; name: string; actionLabel: string } | null;
   battle: BattleState | null;
   dialogue: DialogueState | null;
+  playerX: number;
+  playerY: number;
 }

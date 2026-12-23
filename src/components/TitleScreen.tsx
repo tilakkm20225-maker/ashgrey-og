@@ -74,7 +74,7 @@ export function TitleScreen({ onStart, discoveredCount, totalDiscoveries }: Titl
         </svg>
 
         <p className="mt-4 max-w-md text-sm sm:text-base font-medium text-[#F3EEE0]/95 drop-shadow-[0_2px_6px_rgba(0,0,0,0.6)]">
-          Everyday physics, buoyant ponds, wind, fire, lightning, and wild creatures in a living town-and-route world.
+          Gym battles, rival fights, wild catches, Healing Center, Mart, and a live everyday physics sandbox.
         </p>
 
         <div className="pointer-events-auto mt-8 flex items-center gap-4">

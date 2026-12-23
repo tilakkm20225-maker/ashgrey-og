@@ -359,6 +359,34 @@ export class SandboxEngine {
   }
 
   // ---- RPG PUBLIC API ----
+  public teleportTo(x: number, y: number, label?: string) {
+    soundFX.unlock();
+    if (this.player.heldEntityId !== null) {
+      this.releaseHeld(false);
+    }
+    this.dialogue = null;
+    this.player.x = Math.max(48, Math.min(WORLD_W - 48, x));
+    this.player.y = Math.max(48, Math.min(WORLD_H - 48, y));
+    this.player.vx = 0;
+    this.player.vy = 0;
+    this.player.z = 12;
+    this.player.vz = 0;
+    const comp = this.world.entities.find((e) => e.kind === 'companion');
+    if (comp) {
+      comp.x = this.player.x - 30;
+      comp.y = this.player.y + 8;
+      comp.vx = 0;
+      comp.vy = 0;
+    }
+    this.camX = this.player.x;
+    this.camY = this.player.y;
+    soundFX.playDiscovery();
+    if (label) {
+      addFloatingSign(this.signs, this.player.x, this.player.y, 44, label, '#FFE478');
+    }
+    this.emitSnapshot();
+  }
+
   public interactNearestNpc() {
     if (this.battle || !this.nearNpc) return;
     this.openNpcDialogue(this.nearNpc);
@@ -1704,6 +1732,8 @@ export class SandboxEngine {
           }
         : null,
       dialogue: this.dialogue ? { ...this.dialogue } : null,
+      playerX: Math.round(this.player.x),
+      playerY: Math.round(this.player.y),
     });
   }
 }

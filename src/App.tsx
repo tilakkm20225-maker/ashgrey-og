@@ -34,6 +34,8 @@ const INITIAL_SNAPSHOT: HudSnapshot = {
   nearNpc: null,
   battle: null,
   dialogue: null,
+  playerX: 415,
+  playerY: 560,
 };
 
 export default function App() {
@@ -118,6 +120,7 @@ export default function App() {
           }}
           onReset={() => engineRef.current?.resetWorld()}
           onInteractNpc={() => engineRef.current?.interactNearestNpc()}
+          onTeleport={(x, y, label) => engineRef.current?.teleportTo(x, y, label)}
         />
       )}
 
